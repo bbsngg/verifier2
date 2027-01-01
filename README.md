@@ -8,8 +8,8 @@ Dingjie Song<sup>1,2</sup> · Yaoyao Qian<sup>1</sup> · Lichao Sun<sup>2</sup> 
 
 <sup>1</sup> Gradient Network &nbsp;&nbsp; <sup>2</sup> Lehigh University
 
-[![Paper](https://img.shields.io/badge/Paper-PDF-0e8a7a)](https://bbsngg.github.io/files/Verifier2.pdf)
-[![arXiv](https://img.shields.io/badge/arXiv-coming_soon-lightgrey)](#citation)
+[![Paper](https://img.shields.io/badge/Paper-PDF-0e8a7a)](https://arxiv.org/pdf/2612.50941)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.50941-b31b1b)](https://arxiv.org/abs/2612.50941)
 [![Blog](https://img.shields.io/badge/Blog-English-257de0)](https://bbsngg.github.io/blogs/hackable-agent-benchmarks/)
 [![Blog in Chinese](https://img.shields.io/badge/Blog-%E4%B8%AD%E6%96%87-257de0)](https://bbsngg.github.io/blogs/hackable-agent-benchmarks/zh.html)
 [![Code and data](https://img.shields.io/badge/Code_and_data-coming_soon-lightgrey)](#code-and-data)
@@ -19,7 +19,7 @@ Dingjie Song<sup>1,2</sup> · Yaoyao Qian<sup>1</sup> · Lichao Sun<sup>2</sup> 
 A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. **Verifier²** is an audit agent that reads a task's statement, tests, reference solution and agent runs, and reports flaws in how the task is graded. We first measure it on flaws that are already documented, then use it to audit 15 benchmarks that AI labs cite in model releases.
 
 <p align="center">
-  <a href="https://bbsngg.github.io/files/Verifier2.pdf"><img src="assets/overview.png" width="860" alt="Overview of the study. A verifier can pass incorrect work or fail correct work. Verifier² is first run on 1,778 known flaws and finds 70% of those in the test split, then on 1,417 tasks from 15 benchmarks."></a>
+  <a href="https://arxiv.org/abs/2612.50941"><img src="assets/overview.png" width="860" alt="Overview of the study. A verifier can pass incorrect work or fail correct work. Verifier² is first run on 1,778 known flaws and finds 70% of those in the test split, then on 1,417 tasks from 15 benchmarks."></a>
 </p>
 
 ## Key findings
@@ -63,9 +63,12 @@ We plan to release the following here. Benchmark materials whose license does no
 
 ```bibtex
 @misc{song2026verifying,
-  title  = {Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks},
-  author = {Song, Dingjie and Qian, Yaoyao and Sun, Lichao and Shi, Tianyu and Yang, Eric},
-  year   = {2026},
-  url    = {https://bbsngg.github.io/files/Verifier2.pdf}
+  title         = {Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks},
+  author        = {Song, Dingjie and Qian, Yaoyao and Sun, Lichao and Shi, Tianyu and Yang, Eric},
+  year          = {2026},
+  eprint        = {2612.50941},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.50941}
 }
 ```
